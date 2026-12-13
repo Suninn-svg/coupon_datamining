@@ -1,0 +1,5 @@
+﻿Matrix_Type,Antecedents,Consequents,Support,Confidence,Lift
+Raw_Binary_Matrix (giữ toCoupon_GEQ25min=0),toCoupon_GEQ25min=0,weather=Sunny,0.7294,0.8281,1.0431
+Raw_Binary_Matrix (giữ toCoupon_GEQ25min=0),weather=Sunny,toCoupon_GEQ25min=0,0.7294,0.9189,1.0431
+Raw_Binary_Matrix (giữ toCoupon_GEQ25min=0),toCoupon_GEQ25min=0,direction_same=0,0.6661,0.7562,0.963
+Raw_Binary_Matrix (giữ toCoupon_GEQ25min=0),direction_same=0,toCoupon_GEQ25min=0,0.6661,0.8483,0.963

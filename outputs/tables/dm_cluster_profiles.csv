@@ -1,0 +1,4 @@
+﻿Cluster,Count,Share_Pct,Accept_Rate_Pct,Avg_Bar,Avg_CoffeeHouse,Avg_CarryAway,Avg_RestLow,Avg_RestMid,Avg_Age_Ord,Avg_Income_Ord,Avg_Edu_Ord,Has_Children_Pct
+0,4545,36.04,55.84,0.76,1.11,2.17,1.88,0.89,2.01,2.89,2.71,4.2
+1,3444,27.31,63.76,1.98,2.45,2.99,3.05,1.97,2.75,4.37,3.32,22.2
+2,4621,36.65,52.43,0.58,1.35,2.23,2.11,1.12,4.84,4.09,3.39,92.4

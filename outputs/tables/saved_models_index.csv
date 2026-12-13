@@ -1,0 +1,8 @@
+﻿Role,Scenario,Model,Accuracy,F1_Score,ROC_AUC,File_Path
+Best Overall (ROC-AUC),S2_Clean_Ord_OHE_Scaler,XGBoost,0.7633,0.798,0.8373,outputs/models/best_model_roc_auc.joblib
+Best Overall (F1-Score),S2_Clean_Ord_OHE_Scaler,CatBoost,0.7665,0.8023,0.8305,outputs/models/best_model_f1.joblib
+Best of S1_Baseline_Preprocessed,S1_Baseline_Preprocessed,XGBoost,0.7621,0.7974,0.833,outputs/models/best_per_scenario/S1_Baseline_Preprocessed__xgboost.joblib
+Best of S2_Clean_Ord_OHE_Scaler,S2_Clean_Ord_OHE_Scaler,XGBoost,0.7633,0.798,0.8373,outputs/models/best_per_scenario/S2_Clean_Ord_OHE_Scaler__xgboost.joblib
+Best of S3_FeatureEng_Selection,S3_FeatureEng_Selection,XGBoost,0.7625,0.7969,0.835,outputs/models/best_per_scenario/S3_FeatureEng_Selection__xgboost.joblib
+Best of S3b_FeatureEng_PCA,S3b_FeatureEng_PCA,XGBoost,0.7316,0.7741,0.7949,outputs/models/best_per_scenario/S3b_FeatureEng_PCA__xgboost.joblib
+Best of S4_Imbalance_SMOTE,S4_Imbalance_SMOTE,XGBoost,0.7577,0.7934,0.8352,outputs/models/best_per_scenario/S4_Imbalance_SMOTE__xgboost.joblib

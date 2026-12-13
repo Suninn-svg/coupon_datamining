@@ -1,0 +1,21 @@
+﻿Feature,Importance
+coupon_Restaurant(<20),0.04444010928273201
+coupon_Carry out & Take away,0.042135510593652725
+destination_No Urgent Place,0.031645141541957855
+coupon_Bar,0.03159024566411972
+CoffeeHouse,0.02683463878929615
+weather_Sunny,0.026689983904361725
+expiration,0.023928552865982056
+Bar,0.02253163792192936
+coupon_Coffee House,0.021935714408755302
+passenger_Kid(s),0.021466586738824844
+occupation_Architecture & Engineering,0.019559886306524277
+coupon_Restaurant(20-50),0.019414803013205528
+direction_same,0.01836966909468174
+passenger_Friend(s),0.017725424841046333
+toCoupon_GEQ25min,0.017352614551782608
+maritalStatus_Unmarried partner,0.01702720858156681
+occupation_Student,0.016579752787947655
+maritalStatus_Married partner,0.016172073781490326
+occupation_Education&Training&Library,0.015901420265436172
+time,0.015888817608356476

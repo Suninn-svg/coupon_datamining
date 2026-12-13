@@ -1,0 +1,22 @@
+﻿Model,Strategy,Accuracy,Precision,Recall,F1_Score,ROC_AUC
+Logistic Regression,Default (S3),0.7117,0.7203,0.8043,0.76,0.7586
+Logistic Regression,SMOTE (S4),0.6927,0.7394,0.7079,0.7233,0.7581
+Logistic Regression,Class Weight (S3),0.6963,0.7411,0.7142,0.7274,0.7587
+Decision Tree,Default (S3),0.6998,0.7337,0.7393,0.7365,0.7337
+Decision Tree,SMOTE (S4),0.6713,0.7216,0.6848,0.7028,0.7338
+Decision Tree,Class Weight (S3),0.6943,0.7412,0.7086,0.7245,0.735
+Random Forest,Default (S3),0.7387,0.7383,0.8358,0.784,0.8146
+Random Forest,SMOTE (S4),0.7403,0.7543,0.8043,0.7785,0.8162
+Random Forest,Class Weight (S3),0.7391,0.7624,0.7848,0.7734,0.8175
+Extra Trees,Default (S3),0.7328,0.7385,0.819,0.7767,0.8059
+Extra Trees,SMOTE (S4),0.7276,0.7487,0.7827,0.7653,0.8033
+Extra Trees,Class Weight (S3),0.7343,0.7583,0.7806,0.7693,0.8047
+XGBoost,Default (S3),0.7625,0.774,0.8211,0.7969,0.835
+XGBoost,SMOTE (S4),0.7577,0.7687,0.8197,0.7934,0.8352
+XGBoost,Class Weight (S3),0.7518,0.7829,0.7785,0.7807,0.8335
+LightGBM,Default (S3),0.7593,0.7644,0.8323,0.7969,0.8292
+LightGBM,SMOTE (S4),0.7565,0.7668,0.8204,0.7927,0.8274
+LightGBM,Class Weight (S3),0.7522,0.783,0.7792,0.7811,0.8286
+CatBoost,Default (S3),0.7605,0.7652,0.8337,0.798,0.8314
+CatBoost,SMOTE (S4),0.7609,0.7717,0.8218,0.7959,0.8325
+CatBoost,Class Weight (S3),0.7454,0.7772,0.7729,0.7751,0.8287

@@ -1,0 +1,9 @@
+﻿Model,Stage,CV_ROC_AUC_Mean,CV_ROC_AUC_Std,CV_F1_Mean,CV_Train_AUC_Mean,CV_Gap_AUC,Dev_Train_AUC,Holdout_Accuracy,Holdout_F1,Holdout_ROC_AUC,Holdout_Gap_AUC,Gap_Reduction_vs_Default,Best_Params
+XGBoost,Default,0.7441,0.0159,0.743,0.9693,0.2252,0.9601,0.7322,0.7748,0.7852,0.175,0.0,default
+XGBoost,Tuned,0.7649,0.0174,0.7601,0.8246,0.0597,0.8217,0.7227,0.7675,0.7955,0.0262,0.1488,"{""subsample"": 0.9, ""reg_lambda"": 20.0, ""reg_alpha"": 0.5, ""n_estimators"": 250, ""min_child_weight"": 35, ""max_depth"": 5, ""learning_rate"": 0.03, ""colsample_bytree"": 0.8}"
+LightGBM,Default,0.7466,0.0183,0.7447,0.9589,0.2123,0.945,0.7357,0.7771,0.7973,0.1477,0.0,default
+LightGBM,Tuned,0.7643,0.018,0.7584,0.8252,0.0609,0.8213,0.7239,0.7686,0.7961,0.0252,0.1225,"{""subsample_freq"": 1, ""subsample"": 0.85, ""reg_lambda"": 25.0, ""reg_alpha"": 5.0, ""num_leaves"": 15, ""n_estimators"": 500, ""min_child_samples"": 140, ""max_depth"": 6, ""learning_rate"": 0.02, ""colsample_bytree"": 0.65}"
+CatBoost,Default,0.7527,0.014,0.7514,0.9482,0.1955,0.9356,0.7318,0.7744,0.789,0.1467,0.0,default
+CatBoost,Tuned,0.7623,0.0155,0.7587,0.873,0.1106,0.8628,0.7271,0.7717,0.7975,0.0654,0.0813,"{""subsample"": 0.75, ""min_data_in_leaf"": 50, ""learning_rate"": 0.03, ""l2_leaf_reg"": 10.0, ""iterations"": 550, ""depth"": 5}"
+Random Forest,Default,0.763,0.0185,0.7621,0.9885,0.2255,0.9865,0.7278,0.7738,0.7904,0.1961,0.0,default
+Random Forest,Tuned,0.7649,0.0177,0.7672,0.8766,0.1117,0.87,0.729,0.7773,0.7943,0.0757,0.1204,"{""n_estimators"": 200, ""min_samples_split"": 15, ""min_samples_leaf"": 8, ""max_features"": ""sqrt"", ""max_depth"": 12}"

@@ -1,0 +1,121 @@
+﻿Protocol,Split_Type,Fold_or_Seed,Model,Overlap_Users_Train_Test,Test_Users,Train_Accuracy,Train_ROC_AUC,Accuracy,F1_Score,ROC_AUC,Gap_AUC
+Holdout_80_20 (5 seeds),Random Split,seed_42,XGBoost,561,561,0.8837,0.956,0.7633,0.798,0.8373,0.1187
+Holdout_80_20 (5 seeds),Random Split,seed_42,CatBoost,561,561,0.8521,0.9318,0.7665,0.8023,0.8305,0.1013
+Holdout_80_20 (5 seeds),Random Split,seed_42,LightGBM,561,561,0.8642,0.9433,0.7494,0.7866,0.8287,0.1146
+Holdout_80_20 (5 seeds),Random Split,seed_42,Random Forest,561,561,0.9258,0.9855,0.7387,0.7814,0.8037,0.1818
+Holdout_80_20 (5 seeds),Random Split,seed_42,Logistic Regression,561,561,0.6851,0.738,0.6757,0.7238,0.7184,0.0195
+Holdout_80_20 (5 seeds),Random Split,seed_42,Always Accept (Baseline),561,561,0.5676,0.5,0.5674,0.724,0.5,0.0
+Holdout_80_20 (5 seeds),Random Split,seed_52,XGBoost,558,558,0.885,0.9566,0.7716,0.8076,0.8402,0.1164
+Holdout_80_20 (5 seeds),Random Split,seed_52,CatBoost,558,558,0.8476,0.9315,0.7593,0.7995,0.8342,0.0973
+Holdout_80_20 (5 seeds),Random Split,seed_52,LightGBM,558,558,0.8625,0.9418,0.7589,0.7991,0.8305,0.1113
+Holdout_80_20 (5 seeds),Random Split,seed_52,Random Forest,558,558,0.9279,0.9858,0.7478,0.7912,0.8176,0.1682
+Holdout_80_20 (5 seeds),Random Split,seed_52,Logistic Regression,558,558,0.6842,0.7362,0.6868,0.7353,0.726,0.0101
+Holdout_80_20 (5 seeds),Random Split,seed_52,Always Accept (Baseline),558,558,0.5676,0.5,0.5674,0.724,0.5,0.0
+Holdout_80_20 (5 seeds),Random Split,seed_62,XGBoost,560,560,0.8795,0.9549,0.7641,0.8007,0.8376,0.1173
+Holdout_80_20 (5 seeds),Random Split,seed_62,CatBoost,560,560,0.8521,0.9333,0.7672,0.8031,0.8332,0.1001
+Holdout_80_20 (5 seeds),Random Split,seed_62,LightGBM,560,560,0.8634,0.9442,0.7653,0.8017,0.8293,0.1148
+Holdout_80_20 (5 seeds),Random Split,seed_62,Random Forest,560,560,0.9283,0.9865,0.7375,0.7795,0.8107,0.1758
+Holdout_80_20 (5 seeds),Random Split,seed_62,Logistic Regression,560,560,0.6881,0.7387,0.6721,0.7216,0.7137,0.0251
+Holdout_80_20 (5 seeds),Random Split,seed_62,Always Accept (Baseline),560,560,0.5676,0.5,0.5674,0.724,0.5,0.0
+Holdout_80_20 (5 seeds),Random Split,seed_72,XGBoost,560,560,0.8779,0.9544,0.7605,0.7976,0.8298,0.1245
+Holdout_80_20 (5 seeds),Random Split,seed_72,CatBoost,560,560,0.8518,0.9313,0.7593,0.7972,0.8259,0.1054
+Holdout_80_20 (5 seeds),Random Split,seed_72,LightGBM,560,560,0.8635,0.9416,0.7462,0.7877,0.8171,0.1245
+Holdout_80_20 (5 seeds),Random Split,seed_72,Random Forest,560,560,0.9273,0.9864,0.7355,0.7786,0.8088,0.1777
+Holdout_80_20 (5 seeds),Random Split,seed_72,Logistic Regression,560,560,0.6823,0.7349,0.6828,0.7312,0.728,0.0069
+Holdout_80_20 (5 seeds),Random Split,seed_72,Always Accept (Baseline),560,560,0.5676,0.5,0.5674,0.724,0.5,0.0
+Holdout_80_20 (5 seeds),Random Split,seed_82,XGBoost,562,562,0.8866,0.9579,0.7684,0.8038,0.8382,0.1197
+Holdout_80_20 (5 seeds),Random Split,seed_82,CatBoost,562,562,0.85,0.9319,0.7625,0.8007,0.835,0.097
+Holdout_80_20 (5 seeds),Random Split,seed_82,LightGBM,562,562,0.8627,0.9433,0.7522,0.7924,0.8246,0.1188
+Holdout_80_20 (5 seeds),Random Split,seed_82,Random Forest,562,562,0.9256,0.9853,0.7458,0.7868,0.8109,0.1745
+Holdout_80_20 (5 seeds),Random Split,seed_82,Logistic Regression,562,562,0.6871,0.7385,0.663,0.7193,0.7107,0.0278
+Holdout_80_20 (5 seeds),Random Split,seed_82,Always Accept (Baseline),562,562,0.5676,0.5,0.5674,0.724,0.5,0.0
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_42,XGBoost,0,114,0.8832,0.9571,0.7306,0.7721,0.7853,0.1718
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_42,CatBoost,0,114,0.8517,0.9327,0.7271,0.7701,0.7858,0.1469
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_42,LightGBM,0,114,0.8631,0.9445,0.7329,0.7743,0.792,0.1525
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_42,Random Forest,0,114,0.9253,0.9851,0.7259,0.7704,0.7783,0.2069
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_42,Logistic Regression,0,114,0.6833,0.7315,0.6796,0.727,0.7344,-0.0029
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_42,Always Accept (Baseline),0,114,0.5674,0.5,0.5682,0.7247,0.5,0.0
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_52,XGBoost,0,114,0.8865,0.9588,0.7035,0.757,0.7551,0.2037
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_52,CatBoost,0,114,0.8582,0.937,0.717,0.77,0.7644,0.1726
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_52,LightGBM,0,114,0.8678,0.9467,0.7075,0.7601,0.753,0.1937
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_52,Random Forest,0,114,0.9311,0.9875,0.7027,0.7608,0.7576,0.2299
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_52,Logistic Regression,0,114,0.6933,0.7413,0.6564,0.7208,0.6957,0.0456
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_52,Always Accept (Baseline),0,114,0.5613,0.5,0.5925,0.7442,0.5,0.0
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_62,XGBoost,0,114,0.884,0.9578,0.68,0.7204,0.7363,0.2215
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_62,CatBoost,0,114,0.8552,0.9342,0.6865,0.7276,0.7362,0.198
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_62,LightGBM,0,114,0.8669,0.9462,0.6913,0.731,0.7391,0.2072
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_62,Random Forest,0,114,0.9289,0.9864,0.6933,0.7391,0.7534,0.233
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_62,Logistic Regression,0,114,0.6859,0.7389,0.664,0.7074,0.705,0.0339
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_62,Always Accept (Baseline),0,114,0.5721,0.5,0.5492,0.709,0.5,0.0
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_72,XGBoost,0,114,0.8866,0.9583,0.6843,0.741,0.7398,0.2185
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_72,CatBoost,0,114,0.8555,0.934,0.7014,0.7574,0.7476,0.1864
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_72,LightGBM,0,114,0.8668,0.9442,0.701,0.7553,0.7434,0.2008
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_72,Random Forest,0,114,0.9303,0.9869,0.7126,0.7682,0.7555,0.2314
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_72,Logistic Regression,0,114,0.6845,0.7416,0.6665,0.7246,0.6971,0.0445
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_72,Always Accept (Baseline),0,114,0.5596,0.5,0.5985,0.7488,0.5,0.0
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_82,XGBoost,0,114,0.8873,0.9591,0.6935,0.7355,0.7477,0.2114
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_82,CatBoost,0,114,0.861,0.9366,0.6915,0.7374,0.7452,0.1914
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_82,LightGBM,0,114,0.8701,0.9465,0.6879,0.733,0.7456,0.2009
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_82,Random Forest,0,114,0.9232,0.9855,0.6847,0.735,0.7471,0.2385
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_82,Logistic Regression,0,114,0.6913,0.7388,0.6469,0.7007,0.702,0.0368
+Holdout_80_20 (5 seeds),Group Split (Khách mới),seed_82,Always Accept (Baseline),0,114,0.5719,0.5,0.55,0.7097,0.5,0.0
+CV_5_Fold,Random Split,fold_1,XGBoost,560,560,0.8829,0.9558,0.7617,0.7985,0.838,0.1178
+CV_5_Fold,Random Split,fold_1,CatBoost,560,560,0.8526,0.9323,0.7597,0.7968,0.8349,0.0974
+CV_5_Fold,Random Split,fold_1,LightGBM,560,560,0.8635,0.943,0.7613,0.7984,0.8315,0.1115
+CV_5_Fold,Random Split,fold_1,Random Forest,560,560,0.9273,0.986,0.7486,0.7894,0.818,0.168
+CV_5_Fold,Random Split,fold_1,Logistic Regression,560,560,0.6854,0.7359,0.6729,0.7251,0.7257,0.0102
+CV_5_Fold,Random Split,fold_1,Always Accept (Baseline),560,560,0.5675,0.5,0.5678,0.7243,0.5,0.0
+CV_5_Fold,Random Split,fold_2,XGBoost,559,559,0.8836,0.9573,0.7704,0.8051,0.8493,0.108
+CV_5_Fold,Random Split,fold_2,CatBoost,559,559,0.8512,0.9316,0.7645,0.8025,0.8472,0.0843
+CV_5_Fold,Random Split,fold_2,LightGBM,559,559,0.8609,0.9427,0.7581,0.7961,0.8388,0.1039
+CV_5_Fold,Random Split,fold_2,Random Forest,559,559,0.9241,0.9855,0.7439,0.7876,0.8235,0.162
+CV_5_Fold,Random Split,fold_2,Logistic Regression,559,559,0.6857,0.7351,0.6768,0.7308,0.7295,0.0057
+CV_5_Fold,Random Split,fold_2,Always Accept (Baseline),559,559,0.5675,0.5,0.5678,0.7243,0.5,0.0
+CV_5_Fold,Random Split,fold_3,XGBoost,560,560,0.8832,0.9561,0.7641,0.7988,0.8323,0.1238
+CV_5_Fold,Random Split,fold_3,CatBoost,560,560,0.8531,0.9328,0.7629,0.8,0.8284,0.1043
+CV_5_Fold,Random Split,fold_3,LightGBM,560,560,0.8611,0.9424,0.7605,0.7968,0.8263,0.1161
+CV_5_Fold,Random Split,fold_3,Random Forest,560,560,0.9269,0.9859,0.7458,0.7868,0.8085,0.1773
+CV_5_Fold,Random Split,fold_3,Logistic Regression,560,560,0.6854,0.7358,0.6681,0.7218,0.724,0.0118
+CV_5_Fold,Random Split,fold_3,Always Accept (Baseline),560,560,0.5676,0.5,0.5674,0.724,0.5,0.0
+CV_5_Fold,Random Split,fold_4,XGBoost,556,556,0.8825,0.9558,0.7752,0.8083,0.8416,0.1142
+CV_5_Fold,Random Split,fold_4,CatBoost,556,556,0.8492,0.9327,0.7669,0.8028,0.8415,0.0911
+CV_5_Fold,Random Split,fold_4,LightGBM,556,556,0.863,0.9447,0.7692,0.8043,0.8383,0.1064
+CV_5_Fold,Random Split,fold_4,Random Forest,556,556,0.9281,0.9865,0.7486,0.7895,0.8187,0.1678
+CV_5_Fold,Random Split,fold_4,Logistic Regression,556,556,0.6806,0.7345,0.6959,0.7403,0.7321,0.0023
+CV_5_Fold,Random Split,fold_4,Always Accept (Baseline),556,556,0.5676,0.5,0.5674,0.724,0.5,0.0
+CV_5_Fold,Random Split,fold_5,XGBoost,560,560,0.8852,0.9568,0.7613,0.7972,0.8383,0.1185
+CV_5_Fold,Random Split,fold_5,CatBoost,560,560,0.8515,0.932,0.7669,0.8033,0.8352,0.0969
+CV_5_Fold,Random Split,fold_5,LightGBM,560,560,0.8616,0.9439,0.7605,0.7977,0.8365,0.1074
+CV_5_Fold,Random Split,fold_5,Random Forest,560,560,0.9271,0.9867,0.7486,0.7894,0.8185,0.1682
+CV_5_Fold,Random Split,fold_5,Logistic Regression,560,560,0.684,0.7333,0.684,0.7288,0.7355,-0.0022
+CV_5_Fold,Random Split,fold_5,Always Accept (Baseline),560,560,0.5676,0.5,0.5674,0.724,0.5,0.0
+CV_5_Fold,Group Split (Khách mới),fold_1,XGBoost,0,112,0.8846,0.9574,0.7184,0.7575,0.7794,0.178
+CV_5_Fold,Group Split (Khách mới),fold_1,CatBoost,0,112,0.8591,0.9359,0.7196,0.7607,0.7829,0.153
+CV_5_Fold,Group Split (Khách mới),fold_1,LightGBM,0,112,0.8682,0.9457,0.7156,0.7596,0.7765,0.1692
+CV_5_Fold,Group Split (Khách mới),fold_1,Random Forest,0,112,0.931,0.9863,0.7279,0.7709,0.7858,0.2006
+CV_5_Fold,Group Split (Khách mới),fold_1,Logistic Regression,0,112,0.6803,0.7309,0.6878,0.7339,0.7376,-0.0067
+CV_5_Fold,Group Split (Khách mới),fold_1,Always Accept (Baseline),0,112,0.5726,0.5,0.5474,0.7075,0.5,0.0
+CV_5_Fold,Group Split (Khách mới),fold_2,XGBoost,0,114,0.8831,0.9571,0.7081,0.7613,0.7539,0.2033
+CV_5_Fold,Group Split (Khách mới),fold_2,CatBoost,0,114,0.8529,0.9335,0.7061,0.7608,0.7535,0.18
+CV_5_Fold,Group Split (Khách mới),fold_2,LightGBM,0,114,0.8636,0.9424,0.7121,0.7623,0.7524,0.19
+CV_5_Fold,Group Split (Khách mới),fold_2,Random Forest,0,114,0.9257,0.9856,0.7101,0.7679,0.7559,0.2297
+CV_5_Fold,Group Split (Khách mới),fold_2,Logistic Regression,0,114,0.6872,0.7391,0.6677,0.7308,0.7069,0.0321
+CV_5_Fold,Group Split (Khách mới),fold_2,Always Accept (Baseline),0,114,0.5607,0.5,0.5949,0.746,0.5,0.0
+CV_5_Fold,Group Split (Khách mới),fold_3,XGBoost,0,115,0.8838,0.9557,0.7241,0.7551,0.7835,0.1722
+CV_5_Fold,Group Split (Khách mới),fold_3,CatBoost,0,115,0.8572,0.9351,0.7134,0.7518,0.7747,0.1604
+CV_5_Fold,Group Split (Khách mới),fold_3,LightGBM,0,115,0.8663,0.9448,0.7222,0.758,0.7821,0.1627
+CV_5_Fold,Group Split (Khách mới),fold_3,Random Forest,0,115,0.9311,0.9867,0.7174,0.7594,0.7808,0.2059
+CV_5_Fold,Group Split (Khách mới),fold_3,Logistic Regression,0,115,0.6842,0.733,0.6722,0.7153,0.7305,0.0025
+CV_5_Fold,Group Split (Khách mới),fold_3,Always Accept (Baseline),0,115,0.5735,0.5,0.5438,0.7045,0.5,0.0
+CV_5_Fold,Group Split (Khách mới),fold_4,XGBoost,0,113,0.8899,0.9599,0.7065,0.7474,0.7638,0.1962
+CV_5_Fold,Group Split (Khách mới),fold_4,CatBoost,0,113,0.8547,0.937,0.7164,0.7587,0.7706,0.1664
+CV_5_Fold,Group Split (Khách mới),fold_4,LightGBM,0,113,0.8687,0.9476,0.7045,0.745,0.7614,0.1862
+CV_5_Fold,Group Split (Khách mới),fold_4,Random Forest,0,113,0.932,0.988,0.7172,0.761,0.7729,0.2151
+CV_5_Fold,Group Split (Khách mới),fold_4,Logistic Regression,0,113,0.6817,0.7329,0.6843,0.7325,0.7265,0.0064
+CV_5_Fold,Group Split (Khách mới),fold_4,Always Accept (Baseline),0,113,0.5674,0.5,0.568,0.7245,0.5,0.0
+CV_5_Fold,Group Split (Khách mới),fold_5,XGBoost,0,113,0.8811,0.9567,0.6833,0.7407,0.7334,0.2233
+CV_5_Fold,Group Split (Khách mới),fold_5,CatBoost,0,113,0.8544,0.9346,0.694,0.7507,0.7495,0.1851
+CV_5_Fold,Group Split (Khách mới),fold_5,LightGBM,0,113,0.8678,0.9456,0.6897,0.7449,0.7393,0.2063
+CV_5_Fold,Group Split (Khách mới),fold_5,Random Forest,0,113,0.929,0.9863,0.7036,0.7558,0.7464,0.2399
+CV_5_Fold,Group Split (Khách mới),fold_5,Logistic Regression,0,113,0.6871,0.7447,0.6524,0.7107,0.6789,0.0658
+CV_5_Fold,Group Split (Khách mới),fold_5,Always Accept (Baseline),0,113,0.5635,0.5,0.5837,0.7372,0.5,0.0

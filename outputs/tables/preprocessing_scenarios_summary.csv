@@ -1,0 +1,6 @@
+﻿Scenario,Num_Features,Train_Rows,Train_Y0,Train_Y1,Train_Y1_Pct,Test_Rows,Test_Y0,Test_Y1,Test_Y1_Pct,Description
+S1_Baseline_Preprocessed,87,10088,4362,5726,56.76,2522,1091,1431,56.74,Sử dụng trực tiếp 2 sheet Train & Test từ Du_Lieu_Sau_Khi_PreProcess.xlsx (chưa scale temperature)
+S2_Clean_Ord_OHE_Scaler,62,10088,4362,5726,56.76,2522,1091,1431,56.74,"Từ file gốc: bỏ trùng lặp & cột nhiễu, impute mode Train, Ordinal + One-Hot + StandardScaler"
+S3_FeatureEng_Selection,35,10088,4362,5726,56.76,2522,1091,1431,56.74,S2 + 10 đặc trưng tương tác nghiệp vụ + chọn Top 35 đặc trưng theo RF Importance (fit Train)
+S3b_FeatureEng_PCA,49,10088,4362,5726,56.76,2522,1091,1431,56.74,"S2 + 10 đặc trưng tương tác nghiệp vụ + PCA giữ 95% phương sai (49 PCs, fit Train)"
+S4_Imbalance_SMOTE,35,11452,5726,5726,50.0,2522,1091,1431,56.74,Kịch bản S3 + cân bằng lớp bằng SMOTE chỉ trên tập Train (Test giữ phân bố gốc)

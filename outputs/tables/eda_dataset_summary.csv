@@ -1,0 +1,5 @@
+﻿Dataset,Rows,Columns,Total_Missing_Cells,Columns_With_Missing,Exact_Duplicate_Rows,Y_0_Count,Y_1_Count,Y_0_Pct,Y_1_Pct
+Raw (in-vehicle-coupon-recommendation),12684,26,13370,6,74,5474,7210,43.16,56.84
+Preprocessed - Train,10088,88,0,0,0,4362,5726,43.24,56.76
+Preprocessed - Test,2522,88,0,0,0,1091,1431,43.26,56.74
+Preprocessed - Total (Train+Test),12610,88,0,0,0,5453,7157,43.24,56.76

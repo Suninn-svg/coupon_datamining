@@ -1,0 +1,5 @@
+﻿Min_Support,Max_Len,Apriori_Itemsets,FPGrowth_Itemsets,Counts_Match,Apriori_Time_s,FPGrowth_Time_s,Speedup_FPGrowth_x
+0.65,4,2,2,True,0.005,0.089,0.06
+0.2,4,362,362,True,0.0662,0.6248,0.11
+0.15,4,886,886,True,0.1874,1.2026,0.16
+0.1,4,2793,2793,True,0.4904,1.9995,0.25

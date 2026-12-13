@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "trained_at": "2026-12-13T12:37:00",
+    "python": "3.13.7",
+    "scikit_learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10"
+  },
+  "best_model_roc_auc": {
+    "file": "outputs/models/best_model_roc_auc.joblib",
+    "scenario": "S2_Clean_Ord_OHE_Scaler",
+    "model": "XGBoost",
+    "metrics": {
+      "Accuracy": 0.7633,
+      "Precision": 0.7736,
+      "Recall": 0.8239,
+      "F1_Score": 0.798,
+      "ROC_AUC": 0.8373
+    }
+  },
+  "best_model_f1": {
+    "file": "outputs/models/best_model_f1.joblib",
+    "scenario": "S2_Clean_Ord_OHE_Scaler",
+    "model": "CatBoost",
+    "metrics": {
+      "Accuracy": 0.7665,
+      "Precision": 0.772,
+      "Recall": 0.8351,
+      "F1_Score": 0.8023,
+      "ROC_AUC": 0.8305
+    }
+  },
+  "final_demo_model": "outputs/models/final_model.joblib",
+  "final_demo_schema": "outputs/models/model_schema.json",
+  "preprocessors_file": "outputs/models/preprocessors.joblib",
+  "best_per_scenario_dir": "outputs/models/best_per_scenario"
+}

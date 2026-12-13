@@ -1,0 +1,9 @@
+﻿CV_Scheme,Scenario,Best_Model_In_Scenario,Best_AUC_Mean,Best_AUC_Std,Best_F1_Mean,Best_F1_Std,Scenario_Mean_AUC_All10,Comparison_vs_Top
+GroupKFold_5,S4_Imbalance_SMOTE,CatBoost,0.7643,0.0196,0.7502,0.0179,0.7381,Cao nhất (Mốc đối chiếu)
+GroupKFold_5,S3_FeatureEng_Selection,CatBoost,0.7623,0.0179,0.7594,0.0144,0.7395,Tương đương (Δ=0.0020 ≤ std=0.0196)
+GroupKFold_5,S2_Clean_Ord_OHE_Scaler,Random Forest,0.7598,0.0176,0.7532,0.0114,0.7106,Tương đương (Δ=0.0045 ≤ std=0.0196)
+GroupKFold_5,S3b_FeatureEng_PCA,CatBoost,0.7423,0.0144,0.7464,0.0143,0.7147,Thấp hơn rõ rệt (Δ=0.0220 > std=0.0196)
+StratifiedKFold_5,S2_Clean_Ord_OHE_Scaler,CatBoost,0.8244,0.0053,0.7896,0.0109,0.7693,Cao nhất (Mốc đối chiếu)
+StratifiedKFold_5,S3_FeatureEng_Selection,XGBoost,0.8244,0.0046,0.7914,0.008,0.7876,Tương đương (Δ=0.0000 ≤ std=0.0053)
+StratifiedKFold_5,S4_Imbalance_SMOTE,LightGBM,0.8223,0.0044,0.7893,0.011,0.7864,Tương đương (Δ=0.0021 ≤ std=0.0053)
+StratifiedKFold_5,S3b_FeatureEng_PCA,LightGBM,0.7943,0.0044,0.7763,0.0058,0.7621,Thấp hơn rõ rệt (Δ=0.0301 > std=0.0053)

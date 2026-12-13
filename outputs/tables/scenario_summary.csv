@@ -1,0 +1,6 @@
+﻿Scenario,Mean_Accuracy,Max_Accuracy,Mean_F1,Max_F1,Mean_ROC_AUC,Max_ROC_AUC,Total_Train_Time_s
+S1_Baseline_Preprocessed,0.7148,0.7641,0.7547,0.802,0.7733,0.833,7.503
+S2_Clean_Ord_OHE_Scaler,0.7121,0.7665,0.752,0.8023,0.7714,0.8373,4.714
+S3_FeatureEng_Selection,0.7296,0.7625,0.7709,0.798,0.7906,0.835,5.384
+S3b_FeatureEng_PCA,0.7084,0.7335,0.7549,0.7775,0.7612,0.7949,7.692
+S4_Imbalance_SMOTE,0.7213,0.7609,0.756,0.7959,0.7892,0.8352,11.281

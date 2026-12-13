@@ -1,0 +1,27 @@
+﻿Column,Dtype,Non_Null,Missing_Count,Missing_Pct,Unique_Values,Mode_Value,Audit_Note
+car,str,108,12576,99.15,5,Mazda5,Thiếu >90% -> nên loại bỏ
+CoffeeHouse,str,12467,217,1.71,5,less1,Cần điền khuyết thiếu (Impute)
+Restaurant20To50,str,12495,189,1.49,5,less1,Cần điền khuyết thiếu (Impute)
+CarryAway,str,12533,151,1.19,5,1~3,Cần điền khuyết thiếu (Impute)
+RestaurantLessThan20,str,12554,130,1.02,5,1~3,Cần điền khuyết thiếu (Impute)
+Bar,str,12577,107,0.84,5,never,Cần điền khuyết thiếu (Impute)
+Y,int64,12684,0,0.0,2,1,Hợp lệ
+age,object,12684,0,0.0,8,21,Hợp lệ
+coupon,str,12684,0,0.0,5,Coffee House,Hợp lệ
+destination,str,12684,0,0.0,3,No Urgent Place,Hợp lệ
+direction_opp,int64,12684,0,0.0,2,1,Đa cộng tuyến hoàn hảo với direction_same
+direction_same,int64,12684,0,0.0,2,0,Hợp lệ
+education,str,12684,0,0.0,6,Some college - no degree,Hợp lệ
+expiration,str,12684,0,0.0,2,1d,Hợp lệ
+gender,str,12684,0,0.0,2,Female,Hợp lệ
+has_children,int64,12684,0,0.0,2,0,Hợp lệ
+income,str,12684,0,0.0,9,$25000 - $37499,Hợp lệ
+maritalStatus,str,12684,0,0.0,5,Married partner,Hợp lệ
+occupation,str,12684,0,0.0,25,Unemployed,Hợp lệ
+passanger,str,12684,0,0.0,4,Alone,Lỗi chính tả tên cột (passanger -> passenger)
+temperature,int64,12684,0,0.0,3,80,Hợp lệ
+time,str,12684,0,0.0,5,6PM,Hợp lệ
+toCoupon_GEQ15min,int64,12684,0,0.0,2,1,Hợp lệ
+toCoupon_GEQ25min,int64,12684,0,0.0,2,0,Hợp lệ
+toCoupon_GEQ5min,int64,12684,0,0.0,1,1,Cột hằng số -> không mang thông tin
+weather,str,12684,0,0.0,3,Sunny,Hợp lệ

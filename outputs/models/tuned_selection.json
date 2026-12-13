@@ -1,0 +1,42 @@
+{
+  "selected_model": "Random Forest",
+  "selected_by": "GroupKFold_5 CV ROC-AUC on Development (80%)",
+  "feature_pipeline": "CouponFeatureTransformer(use_domain_features=True, select_top_k=None, scale=True)",
+  "best_params": {
+    "n_estimators": 200,
+    "min_samples_split": 15,
+    "min_samples_leaf": 8,
+    "max_features": "sqrt",
+    "max_depth": 12
+  },
+  "cv_metrics": {
+    "CV_ROC_AUC_Mean": 0.7649,
+    "CV_ROC_AUC_Std": 0.0177,
+    "CV_F1_Mean": 0.7672,
+    "CV_Gap_AUC": 0.1117
+  },
+  "holdout_metrics": {
+    "Holdout_Accuracy": 0.729,
+    "Holdout_F1": 0.7773,
+    "Holdout_ROC_AUC": 0.7943,
+    "Holdout_Gap_AUC": 0.0757
+  },
+  "optimal_threshold_f1": 0.41,
+  "threshold_comparison_holdout": {
+    "default_0.50": {
+      "threshold": 0.5,
+      "accuracy": 0.729,
+      "precision": 0.7291,
+      "recall": 0.8323,
+      "f1": 0.7773
+    },
+    "optimal_f1": {
+      "threshold": 0.41,
+      "accuracy": 0.7216,
+      "precision": 0.6977,
+      "recall": 0.8999,
+      "f1": 0.786
+    },
+    "oof_best_f1": 0.7721
+  }
+}

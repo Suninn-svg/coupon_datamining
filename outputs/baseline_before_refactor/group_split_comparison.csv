@@ -1,0 +1,21 @@
+﻿Protocol,Split_Type,Model,Overlap_Users_Mean,Accuracy_Mean,Accuracy_Std,F1_Mean,F1_Std,ROC_AUC_Mean,ROC_AUC_Std,Train_AUC_Mean,Gap_AUC_Mean,Accuracy (mean±std),F1 (mean±std),ROC_AUC (mean±std),Primary_Metric_Note
+Holdout_80_20 (5 seeds),Random Split,XGBoost,560.2,0.7656,0.0044,0.8015,0.0042,0.8366,0.004,0.956,0.1193,0.7656 ± 0.0044,0.8015 ± 0.0042,0.8366 ± 0.0040,Tham chiếu (cùng người xuất hiện ở cả train & test)
+Holdout_80_20 (5 seeds),Random Split,CatBoost,560.2,0.763,0.0038,0.8005,0.0023,0.8318,0.0037,0.932,0.1002,0.7630 ± 0.0038,0.8005 ± 0.0023,0.8318 ± 0.0037,Tham chiếu (cùng người xuất hiện ở cả train & test)
+Holdout_80_20 (5 seeds),Random Split,LightGBM,560.2,0.7544,0.0077,0.7935,0.0067,0.826,0.0055,0.9428,0.1168,0.7544 ± 0.0077,0.7935 ± 0.0067,0.8260 ± 0.0055,Tham chiếu (cùng người xuất hiện ở cả train & test)
+Holdout_80_20 (5 seeds),Random Split,Random Forest,560.2,0.7411,0.0054,0.7835,0.0054,0.8103,0.005,0.9859,0.1756,0.7411 ± 0.0054,0.7835 ± 0.0054,0.8103 ± 0.0050,Tham chiếu (cùng người xuất hiện ở cả train & test)
+Holdout_80_20 (5 seeds),Random Split,Logistic Regression,560.2,0.6761,0.0093,0.7262,0.0067,0.7194,0.0075,0.7373,0.0179,0.6761 ± 0.0093,0.7262 ± 0.0067,0.7194 ± 0.0075,Tham chiếu (cùng người xuất hiện ở cả train & test)
+Holdout_80_20 (5 seeds),Group Split (Khách mới),XGBoost,0.0,0.6984,0.0201,0.7452,0.0199,0.7529,0.0196,0.9582,0.2054,0.6984 ± 0.0201,0.7452 ± 0.0199,0.7529 ± 0.0196,Thước đo chính cho khách hàng mới
+Holdout_80_20 (5 seeds),Group Split (Khách mới),CatBoost,0.0,0.7047,0.0171,0.7525,0.0193,0.7558,0.0196,0.9349,0.179,0.7047 ± 0.0171,0.7525 ± 0.0193,0.7558 ± 0.0196,Thước đo chính cho khách hàng mới
+Holdout_80_20 (5 seeds),Group Split (Khách mới),LightGBM,0.0,0.7041,0.0179,0.7507,0.0185,0.7546,0.0215,0.9456,0.191,0.7041 ± 0.0179,0.7507 ± 0.0185,0.7546 ± 0.0215,Thước đo chính cho khách hàng mới
+Holdout_80_20 (5 seeds),Group Split (Khách mới),Random Forest,0.0,0.7038,0.0161,0.7547,0.0166,0.7584,0.0118,0.9863,0.2279,0.7038 ± 0.0161,0.7547 ± 0.0166,0.7584 ± 0.0118,Thước đo chính cho khách hàng mới
+Holdout_80_20 (5 seeds),Group Split (Khách mới),Logistic Regression,0.0,0.6627,0.0122,0.7161,0.0115,0.7068,0.0159,0.7384,0.0316,0.6627 ± 0.0122,0.7161 ± 0.0115,0.7068 ± 0.0159,Thước đo chính cho khách hàng mới
+CV_5_Fold,Random Split,XGBoost,559.0,0.7665,0.0061,0.8016,0.0048,0.8399,0.0062,0.9564,0.1165,0.7665 ± 0.0061,0.8016 ± 0.0048,0.8399 ± 0.0062,Tham chiếu (cùng người xuất hiện ở cả train & test)
+CV_5_Fold,Random Split,CatBoost,559.0,0.7642,0.003,0.8011,0.0027,0.8374,0.0072,0.9323,0.0948,0.7642 ± 0.0030,0.8011 ± 0.0027,0.8374 ± 0.0072,Tham chiếu (cùng người xuất hiện ở cả train & test)
+CV_5_Fold,Random Split,LightGBM,559.0,0.7619,0.0042,0.7987,0.0033,0.8343,0.0053,0.9433,0.109,0.7619 ± 0.0042,0.7987 ± 0.0033,0.8343 ± 0.0053,Tham chiếu (cùng người xuất hiện ở cả train & test)
+CV_5_Fold,Random Split,Random Forest,559.0,0.7471,0.0022,0.7885,0.0012,0.8174,0.0054,0.9861,0.1687,0.7471 ± 0.0022,0.7885 ± 0.0012,0.8174 ± 0.0054,Tham chiếu (cùng người xuất hiện ở cả train & test)
+CV_5_Fold,Random Split,Logistic Regression,559.0,0.6795,0.0108,0.7294,0.007,0.7294,0.0047,0.7349,0.0056,0.6795 ± 0.0108,0.7294 ± 0.0070,0.7294 ± 0.0047,Tham chiếu (cùng người xuất hiện ở cả train & test)
+CV_5_Fold,Group Split (Khách mới),XGBoost,0.0,0.7081,0.0156,0.7524,0.0083,0.7628,0.0203,0.9574,0.1946,0.7081 ± 0.0156,0.7524 ± 0.0083,0.7628 ± 0.0203,Thước đo chính cho khách hàng mới
+CV_5_Fold,Group Split (Khách mới),CatBoost,0.0,0.7099,0.0102,0.7566,0.0049,0.7662,0.0142,0.9352,0.169,0.7099 ± 0.0102,0.7566 ± 0.0049,0.7662 ± 0.0142,Thước đo chính cho khách hàng mới
+CV_5_Fold,Group Split (Khách mới),LightGBM,0.0,0.7088,0.0124,0.754,0.0084,0.7623,0.0175,0.9452,0.1829,0.7088 ± 0.0124,0.7540 ± 0.0084,0.7623 ± 0.0175,Thước đo chính cho khách hàng mới
+CV_5_Fold,Group Split (Khách mới),Random Forest,0.0,0.7152,0.0091,0.763,0.0062,0.7684,0.0167,0.9866,0.2182,0.7152 ± 0.0091,0.7630 ± 0.0062,0.7684 ± 0.0167,Thước đo chính cho khách hàng mới
+CV_5_Fold,Group Split (Khách mới),Logistic Regression,0.0,0.6729,0.0141,0.7246,0.0108,0.7161,0.0237,0.7361,0.02,0.6729 ± 0.0141,0.7246 ± 0.0108,0.7161 ± 0.0237,Thước đo chính cho khách hàng mới
