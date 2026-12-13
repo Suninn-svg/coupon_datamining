@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coupon Predictor — Dự đoán chấp nhận mã giảm giá</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <div>
+          <h1 class="brand-title">Coupon Predictor</h1>
+          <p class="brand-sub">Dự đoán khả năng khách hàng chấp nhận mã giảm giá trên xe</p>
+        </div>
+      </div>
+      <div class="model-pill" id="header-model-pill">Đang tải mô hình…</div>
+    </div>
+    <nav class="container tabs" role="tablist" aria-label="Chức năng chính">
+      <button class="tab active" data-tab="manual" role="tab" aria-selected="true">Nhập tay</button>
+      <button class="tab" data-tab="csv" role="tab" aria-selected="false">Tải file CSV</button>
+      <button class="tab" data-tab="metrics" role="tab" aria-selected="false">Chỉ số &amp; Đánh giá</button>
+    </nav>
+  </header>
+
+  <main class="container main">
+    <!-- ==================== TAB 1: NHẬP TAY ==================== -->
+    <section id="tab-manual" class="tab-panel active">
+      <div class="manual-grid">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2 class="card-title">Thông số tình huống</h2>
+              <p class="card-hint">22 thuộc tính đầu vào theo schema chuẩn của mô hình</p>
+            </div>
+            <div class="preset-row" id="preset-buttons"></div>
+          </div>
+
+          <form id="manual-form" class="form-sections"></form>
+
+          <div class="form-footer">
+            <button type="button" class="btn btn-ghost" id="btn-reset">Đặt lại mặc định</button>
+            <button type="submit" form="manual-form" class="btn btn-primary" id="btn-predict">
+              Dự đoán ngay
+            </button>
+          </div>
+          <div class="alert alert-error hidden" id="manual-error"></div>
+        </div>
+
+        <aside class="sticky-col">
+          <div class="card result-card">
+            <div class="card-head compact">
+              <h2 class="card-title">Kết quả dự đoán</h2>
+              <span class="mono-muted" id="manual-latency"></span>
+            </div>
+
+            <div class="result-main" id="manual-result-box">
+              <div class="result-empty">Chọn thông số và nhấn <strong>Dự đoán ngay</strong>.</div>
+            </div>
+
+            <div class="threshold-box">
+              <div class="threshold-head">
+                <label for="manual-threshold">Ngưỡng quyết định</label>
+                <span class="mono-strong" id="manual-threshold-val">0.41</span>
+              </div>
+              <input type="range" id="manual-threshold" min="0.10" max="0.90" step="0.01" value="0.41" />
+              <div class="threshold-quick">
+                <button type="button" class="chip" id="manual-th-opt">0.41 · Tối ưu F1</button>
+                <button type="button" class="chip" id="manual-th-def">0.50 · Mặc định</button>
+              </div>
+            </div>
+
+            <div class="signals-box hidden" id="manual-signals-box">
+              <h3 class="mini-label">Tín hiệu ngữ cảnh chính</h3>
+              <ul id="manual-signals-list"></ul>
+            </div>
+          </div>
+
+          <div class="card compact-metrics-card">
+            <h3 class="mini-label">Độ đo mô hình đang dùng (Khách mới)</h3>
+            <div class="mini-kpi-grid" id="sidebar-model-kpis"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: TẢI FILE CSV ==================== -->
+    <section id="tab-csv" class="tab-panel">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2 class="card-title">Dự đoán hàng loạt từ file CSV</h2>
+            <p class="card-hint">
+              Tải lên file <code>.csv</code> chứa 22 cột đầu vào (tự động nhận <code>passanger</code> hoặc <code>passenger</code>).
+              Nếu file có sẵn cột nhãn <code>Y</code> (0/1), hệ thống tự động tính các chỉ số đánh giá ngay lập tức.
+            </p>
+          </div>
+          <a class="btn btn-ghost" href="/api/sample-csv" download="coupon_sample_30rows.csv">
+            Tải CSV mẫu (30 dòng)
+          </a>
+        </div>
+
+        <div class="csv-controls">
+          <label class="dropzone" id="csv-dropzone" for="csv-file-input">
+            <input type="file" id="csv-file-input" accept=".csv,text/csv" hidden />
+            <div class="dropzone-title" id="csv-filename">Kéo thả file CSV vào đây hoặc bấm để chọn tệp</div>
+            <div class="dropzone-sub">Định dạng .csv · UTF-8 · Hỗ trợ tính độ đo trực tiếp khi có cột Y</div>
+          </label>
+
+          <div class="csv-threshold-panel">
+            <div class="threshold-head">
+              <label for="csv-threshold">Ngưỡng quyết định</label>
+              <span class="mono-strong" id="csv-threshold-val">0.41</span>
+            </div>
+            <input type="range" id="csv-threshold" min="0.10" max="0.90" step="0.01" value="0.41" />
+            <div class="threshold-quick">
+              <button type="button" class="chip" id="csv-th-opt">0.41 · Tối ưu F1</button>
+              <button type="button" class="chip" id="csv-th-def">0.50 · Mặc định</button>
+            </div>
+            <button type="button" class="btn btn-primary full-width" id="btn-run-csv" disabled>
+              Chạy dự đoán CSV
+            </button>
+          </div>
+        </div>
+
+        <div class="alert alert-error hidden" id="csv-error"></div>
+      </div>
+
+      <div id="csv-results-area" class="hidden">
+        <div class="kpi-grid four-cols" id="csv-summary-kpis"></div>
+
+        <!-- Độ đo trực tiếp nếu CSV có cột Y -->
+        <div class="card hidden" id="csv-live-metrics-card">
+          <div class="card-head compact">
+            <div>
+              <h2 class="card-title">Độ đo trực tiếp trên file CSV vừa chạy</h2>
+              <p class="card-hint" id="csv-live-metrics-sub">Tính tự động dựa trên cột nhãn thực tế Y trong file</p>
+            </div>
+          </div>
+          <div class="live-eval-layout">
+            <div class="kpi-grid five-cols" id="csv-live-kpis"></div>
+            <div class="cm-box" id="csv-confusion-matrix"></div>
+          </div>
+        </div>
+
+        <!-- Phân bố xác suất -->
+        <div class="card">
+          <div class="card-head compact">
+            <h2 class="card-title">Phân bố xác suất dự đoán P(Y = 1)</h2>
+            <span class="mono-muted" id="csv-dist-note"></span>
+          </div>
+          <div class="hist-chart" id="csv-prob-hist"></div>
+        </div>
+
+        <!-- Bảng kết quả từng dòng -->
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2 class="card-title">Chi tiết kết quả dự đoán</h2>
+              <p class="card-hint" id="csv-table-note"></p>
+            </div>
+            <div class="table-actions">
+              <select id="csv-filter" class="select-compact" aria-label="Lọc kết quả">
+                <option value="all">Tất cả dòng</option>
+                <option value="1">Chỉ Chấp nhận (Y=1)</option>
+                <option value="0">Chỉ Từ chối (Y=0)</option>
+              </select>
+              <button type="button" class="btn btn-primary" id="btn-download-csv">Tải kết quả (.csv)</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="csv-preview-table"></table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: CHỈ SỐ & ĐÁNH GIÁ ==================== -->
+    <section id="tab-metrics" class="tab-panel">
+      <div class="kpi-grid four-cols" id="metrics-top-kpis"></div>
+
+      <div class="card">
+        <div class="card-head compact">
+          <div>
+            <h2 class="card-title">Random Split vs Group Split (Thước đo chính cho khách mới)</h2>
+            <p class="card-hint">
+              Group Split bảo đảm 0 người dùng trùng giữa Train và Test (567 hồ sơ cá nhân) — phản ánh sát thực tế triển khai.
+            </p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="table-group-split"></table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head compact">
+          <div>
+            <h2 class="card-title">Trước và Sau tinh chỉnh siêu tham số (GroupKFold 5-Fold)</h2>
+            <p class="card-hint">Chính quy hóa chống overfit giúp giảm 55%–85% Gap (Train − Test) ở cả 4 mô hình.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="table-tuning"></table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head compact">
+          <div>
+            <h2 class="card-title">So sánh kịch bản tiền xử lý qua 5-Fold CV (Quy tắc sai số chuẩn std)</h2>
+            <p class="card-hint">Chỉ kết luận tốt hơn / thấp hơn rõ rệt khi |Δmean| &gt; std, ngược lại đánh giá tương đương.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="table-cv-scenarios"></table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head compact">
+          <div>
+            <h2 class="card-title">Biểu đồ trực quan đánh giá mô hình</h2>
+            <p class="card-hint">Bấm vào từng biểu đồ để phóng to.</p>
+          </div>
+        </div>
+        <div class="fig-grid" id="metrics-figures"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head compact">
+          <h2 class="card-title">Thông tin gói mô hình &amp; Môi trường</h2>
+        </div>
+        <div class="meta-grid" id="model-metadata-box"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox xem ảnh phóng to -->
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true">
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Đóng">×</button>
+      <img id="lightbox-img" alt="Biểu đồ phóng to" />
+      <p id="lightbox-cap"></p>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
